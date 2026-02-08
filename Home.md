@@ -4,6 +4,8 @@
 
 [Project](https://github.com/EnderDragon114514/AEOS)
 
+[Build](https://github.com/EnderDragon114514/AEOS/wiki/Building)
+
 [Installation](https://github.com/EnderDragon114514/AEOS/wiki/Installation)
 
 [Offical website](http://lithiumproj.ink/aeos.html)
