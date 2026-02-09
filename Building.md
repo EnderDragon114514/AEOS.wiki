@@ -20,7 +20,7 @@ Source code
 src/
 |-51kern.cpp(Kernel and RbVM Executor source file)
 |-bgidm.cpp(BGIDM Source file)
-|-ABIS.cpp(AEOS Boot and Initilazer Service source file)
+|-ABKI.cpp(AEOS Boot and Kernel Initilazer Service source file)
 |-memdef.h(Memory definition file for Kernel)
 |-memdef.cpp(Memory definition file chainer for Kernel)
 |-memdef1.h(External memory definitions)
@@ -40,7 +40,7 @@ BOOTDISK
 |-config.sys(DOS Driver configuration)
 |-autoexec.bat(AutoExec script for MS-DOS)
 |-51kern.exe(AEOS 5.11 Kernel and RbVM Executor)
-|-ABIS.EXE(AEOS Boot and Initilazer Service)
+|-ABKI.EXE(AEOS Boot and Kernel Initilazer Service)
 |-bgidm.exe(BorlandGraphicsInterface Display Manager,Graphics interface for AEOS)
 |-BGI/(BGI Video Driver)
 |-ROOTFS/(RTFS for AEOS)
